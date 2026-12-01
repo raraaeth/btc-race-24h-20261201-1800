@@ -38,7 +38,7 @@ const BUY_SLICE_UNITS = 100_000_000n; // 100 USDC
 /** The position's value at the latest close may not grow past this. */
 const POSITION_CAP_UNITS = 950_000_000n; // 950 USDC
 /** Sell when the close is at least this many bps above the sell anchor. */
-const SELL_TRIGGER_BPS = 25n;
+const SELL_TRIGGER_BPS = 20n;
 /** Buy when the close is at least this many bps below the buy anchor. */
 const BUY_TRIGGER_BPS = 20n;
 /**

@@ -27,7 +27,7 @@ import type { BarsState, Batch, OrderInput } from './vendor/makefun-bars.ts';
 
 // ---------------------------------------------------------------- parameters
 
-const MODE: 'single' | 'two' = 'single';
+const MODE: 'single' | 'two' = 'two';
 
 /** Core position bought when flat: 70% of the 1,000 USDC start. */
 const CORE_BUY_UNITS = 700_000_000n; // 700 USDC in quote units (scale 6)

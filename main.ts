@@ -40,7 +40,7 @@ const POSITION_CAP_UNITS = 950_000_000n; // 950 USDC
 /** Sell when the close is at least this many bps above the sell anchor. */
 const SELL_TRIGGER_BPS = 25n;
 /** Buy when the close is at least this many bps below the buy anchor. */
-const BUY_TRIGGER_BPS = 30n;
+const BUY_TRIGGER_BPS = 20n;
 /**
  * Slippage budget named on every order, measured from the latest close. It
  * must cover the 2 bps modelled slippage, the constant-product impact of our
